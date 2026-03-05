@@ -1,0 +1,10 @@
+admin
+login.php
+search.php
+categories.php
+artists.php
+product.php
+secured
+test
+backup
+old
